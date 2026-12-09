@@ -1,0 +1,14 @@
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.AssemblyInfoInputs.cache
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.AssemblyInfo.cs
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.csproj.CoreCompileInputs.cache
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.dll
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\refint\TugasPertemuan13.dll
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.pdb
+C:\Users\Hype\Downloads\Pertemuan13\bin\Debug\net8.0-windows\TugasPertemuan13.exe
+C:\Users\Hype\Downloads\Pertemuan13\bin\Debug\net8.0-windows\TugasPertemuan13.deps.json
+C:\Users\Hype\Downloads\Pertemuan13\bin\Debug\net8.0-windows\TugasPertemuan13.runtimeconfig.json
+C:\Users\Hype\Downloads\Pertemuan13\bin\Debug\net8.0-windows\TugasPertemuan13.dll
+C:\Users\Hype\Downloads\Pertemuan13\bin\Debug\net8.0-windows\TugasPertemuan13.pdb
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\TugasPertemuan13.genruntimeconfig.cache
+C:\Users\Hype\Downloads\Pertemuan13\obj\Debug\net8.0-windows\ref\TugasPertemuan13.dll
